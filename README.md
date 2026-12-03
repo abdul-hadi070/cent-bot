@@ -15,7 +15,7 @@ How it works (all free):
 
 ## Step 1 – ntfy app on your phone
 1. Install **ntfy** (Play Store / App Store).
-2. Tap **+**, make up a secret topic name, e.g. `cent-alert-ahmed-48291`, server `ntfy.sh`, **Subscribe**.
+2. Tap **+**, make up a secret topic name that only you know (your name + random letters and numbers), server `ntfy.sh`, **Subscribe**.
 3. Android: allow sound + "override Do Not Disturb", and turn off battery optimisation for ntfy.
 
 ## Step 2 – Put the bot on GitHub
